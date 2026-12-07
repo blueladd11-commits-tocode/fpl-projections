@@ -1,0 +1,48 @@
+{
+  "gameweek": 14,
+  "skipped_no_actual": 0,
+  "excluded_ineligible": 299,
+  "mean_pred": 3.119,
+  "mean_actual": 2.925,
+  "bias": 1.066,
+  "results": [
+    {
+      "model": "v0-baseline",
+      "n": 200,
+      "mae": 2.5275,
+      "rmse": 3.3125,
+      "spearman": 0.1998,
+      "top10_hit": 0.1,
+      "top30_hit": 0.173
+    },
+    {
+      "model": "naive_recent6",
+      "n": 200,
+      "mae": 2.5409,
+      "rmse": 3.4744,
+      "spearman": 0.2666,
+      "top10_hit": 0.022,
+      "top30_hit": 0.173
+    },
+    {
+      "model": "fpl ep_next (pre-deadline)",
+      "n": 200,
+      "mae": 2.5735,
+      "rmse": 3.5416,
+      "spearman": 0.261,
+      "top10_hit": 0.0,
+      "top30_hit": 0.262
+    },
+    {
+      "model": "price only (baseline)",
+      "n": 200,
+      "mae": 3.7795,
+      "rmse": 4.1541,
+      "spearman": 0.1474,
+      "top10_hit": 0.167,
+      "top30_hit": 0.273
+    }
+  ],
+  "projections_file": "projections_gw14_20261205T075723Z_gw14.csv",
+  "actuals_source": "live API"
+}
